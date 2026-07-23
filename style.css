@@ -1,0 +1,114 @@
+/* ==========================================================
+   BASE DO SITE
+   ========================================================== */
+body {
+  background-color: #f0f4f8;
+  font-size: 1rem;
+}
+ 
+/* ==========================================================
+   CABEÇALHO (HEADER)
+   ========================================================== */
+header {
+  border-radius: 0 0 16px 16px;
+}
+ 
+.custom-header {
+  background-color: #6d6d6d;
+  color: #ffffff;
+  padding: 40px 30px;
+}
+ 
+.custom-header h1 {
+  font-size: 2.00rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+ 
+/* ==========================================================
+   ITENS DE CONTATO (idade, localização, telefone, e-mail, github)
+   ========================================================== */
+.contact-item {
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+ 
+.contact-item i {
+  color: #ff3366;
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+ 
+.contact-item a {
+  color: #ffffff;
+  text-decoration: none;
+}
+ 
+.contact-item a:hover {
+  text-decoration: underline;
+}
+ 
+/* ==========================================================
+   CORPO DO CURRÍCULO (CARDS DE SEÇÃO)
+   ========================================================== */
+.cv-body {
+  padding: 25px 0;
+}
+ 
+.cv-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+ 
+.section-title {
+  color: #0f2c7a;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+ 
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 35px;
+  height: 3px;
+  background-color: #0f2c7a;
+}
+ 
+/* ==========================================================
+   IMAGENS
+   - Ícones de tecnologia (html, css, js, bootstrap, github)
+   - Regra específica em vez de afetar TODAS as imagens do site
+   ========================================================== */
+.simbolos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+ 
+.simbolos img {
+  height: 60px;
+}
+ 
+/* ==========================================================
+   TEXTO GERAL DO CONTEÚDO PRINCIPAL
+   - Peso de fonte definido diretamente aqui,
+     sem precisar de !important
+   ========================================================== */
+main {
+  font-weight: 400;
+}
+ 
